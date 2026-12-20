@@ -109,7 +109,8 @@ services:
       GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/horizon/dashboard.json
       GF_USERS_DEFAULT_LANGUAGE: ru-RU
     volumes:
-      - ./ops/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./ops/grafana/provisioning/dashboards:/etc/grafana/provisioning/dashboards:ro
+      - ./ops/grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
       - ./ops/grafana/dashboards:/etc/grafana/horizon:ro
     ports:
       - "127.0.0.1:${GRAFANA_PORT:-3000}:3000"
