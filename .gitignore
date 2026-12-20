@@ -1,0 +1,14 @@
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.sqlite*
+.env
+.venv/
+web/node_modules/
+web/dist*/
+web/offline/
+web/src/demo.json
+artifacts/
+test-results/
+.DS_Store

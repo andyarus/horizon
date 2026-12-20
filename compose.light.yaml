@@ -1,0 +1,14 @@
+name: horizon-light
+services:
+  api:
+    build: .
+    init: true
+    environment:
+      HORIZON_MODE: light
+      SQLITE_PATH: /var/lib/horizon/horizon.sqlite3
+    volumes:
+      - local-data:/var/lib/horizon
+    ports:
+      - "127.0.0.1:${HORIZON_PORT:-8000}:8000"
+volumes:
+  local-data:
