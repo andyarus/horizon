@@ -1,0 +1,71 @@
+.reader { display: flex; flex-direction: column; flex: 0 0 45%; min-width: 0; background: #eef2f6; border-left: 1px solid var(--line) }
+.reader-title,.reader-tools {
+  display: flex; align-items: center; flex: none; gap: 5px; color: var(--text);
+  padding: 12px 16px 12px 23px; background: #fafbfd;
+}
+.reader-title h2 { margin: 0 auto 0 5px; font: 630 14px/1.4 Inter,sans-serif; letter-spacing: -.014em }
+.reader-title>svg { color: var(--quiet) }
+.reader-title .icon:last-child svg { width: 19px; height: 19px }
+.reader-tools { border: 1px solid var(--line); border-width: 1px 0; padding: 6px 19px 6px 12px; background-color: #f6f8fb; gap: 2px; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap }
+.reader-tools .icon svg { width: 16px; height: 16px }
+.tool-space { flex: 1 }
+.reader-tools i { margin: 0 12px 0 7px; height: 17px; background-color: #d3dee7 }
+.zoom { width: 40px; height: 32px; font-weight: 520; text-align: center }
+.original { color: var(--teal); font-weight: 570; display: flex; align-items: center; gap: 7px; padding: 6px 2px }
+.original:hover { color: #094737; text-decoration: underline }
+.paper-holder { padding: clamp(16px,1.6vw,34px); overflow: auto; flex: 1; scrollbar-color: #c6d2dc transparent; scrollbar-width: thin; overscroll-behavior: contain }
+.paper {
+  max-width: 760px; min-height: 100%; margin: 0 auto; padding: 7% 7.2% 6%; background: white;
+  box-shadow: 0 1px 2px #0e314216, 0 4px 12px #0e31420a; border-radius: 4px; border: 1px solid #dde4eb;
+  color: #2b3d4e; overflow-wrap: anywhere; display: flex; flex-direction: column;
+}
+.paper-label,.paper footer { font-size: .805em; color: #5d7287; display: flex; align-items: center; justify-content: space-between; gap: 10px }
+.paper-label { border-bottom: 1px solid #b9c7d0; padding-bottom: 10px; font-weight: 510 }
+.paper-label span:first-child { font-weight: 720; color: #24455e; letter-spacing: .045em }
+.paper-label span:last-child { text-align: right; white-space: pre-wrap }
+.paper h3 { font-size: 1.29em; letter-spacing: -.022em; line-height: 1.35; margin: 19px 0 3px; color: #142b40 }
+.paper h4 { font: 650 .97em/1.45 Inter,sans-serif; letter-spacing: -.012em; margin: 20px 0 8px; color: #1c334a }
+.paper section+section p:first-child { margin-top: .8em }
+.paper p { font-size: .93em; line-height: 1.67; white-space: pre-line }
+.paper mark { background-color: #ffefad; padding: .12em .12em; margin: 0 -.12em; border-radius: 2px; color: #322d17; -webkit-box-decoration-break: clone; box-decoration-break: clone }
+.table-scroll { margin: 15px 0 3px; overflow-x: auto }
+.paper table { font-size: .82em; width: 100%; border-collapse: collapse; min-width: 225px; text-align: left }
+.paper th,.paper td { padding: 8px 10px; border: 1px solid #d3dee6 }
+.paper th { font-weight: 600; background: #f1f5f8 }
+.paper footer { margin-top: auto; padding-top: 30px; font-size: .77em; color: #708296; position: relative }
+.paper footer:before { content: ''; position: absolute; top: 19px; height: 1px; background: #d3dfe9; width: 100% }
+.reader.expanded { position: fixed; inset: 0; z-index: 3 }
+.reader.expanded .paper { padding: 48px 58px }
+.reader.expanded .reader-tools,.reader.expanded .reader-title { padding-inline: max(12px,calc((100vw - 780px)/2)) }
+.back-to-cite { align-self: center; background: white; color: var(--teal); border: 1px solid #bfded7; display: flex; align-items: center; gap: 7px; margin: 0 0 14px; padding: 9px 14px; border-radius: 24px; font-size: 13px; font-weight: 550 }
+@media (min-width:900px) and (max-width:1149px),(max-width:420px) {
+  .reader-tools { padding-inline: 8px 12px; font-size: 11px }
+  .reader-tools .icon { width: 27px }
+  .reader-tools i { margin: 0 7px 0 6px }
+  .reader-tools .original { gap: 4px }
+  .reader-title { padding-inline: 15px 9px }
+  .reader-title h2 { font-size: 13px }
+  .paper-holder { padding: 12px }
+  .paper { padding: 6% }
+  .paper table { font-size: .78em }
+  .paper th,.paper td { padding: 6px }
+}
+@media (max-width:899px) {
+  .reader { position: fixed; inset: 0; z-index: 3; border-left: 0; padding-block: env(safe-area-inset-top) env(safe-area-inset-bottom) }
+  .reader-tools .icon { height: 35px }
+  .reader-title { padding-block: 9px }
+}
+@media (max-width:355px),(min-width:900px) and (max-width:930px) {
+  .reader-tools i,.reader-tools .original svg { display: none }
+  .reader-tools .original { margin-left: 4px }
+}
+.paper th { overflow-wrap: normal }
+@media (min-width:900px) and (max-height:756px) {
+  .reader-title { padding-block: 6px }
+  .reader-tools { padding-block: 3px }
+  .paper { padding-block: 5% }
+  .paper h3 { margin-top: 12px }
+  .paper h4 { margin-top: 14px }
+  .paper p { line-height: 1.55 }
+  .paper-holder { padding-block: 14px }
+}

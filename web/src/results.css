@@ -1,0 +1,167 @@
+.result-label { display: flex; flex-wrap: wrap; align-items: center; margin-top: clamp(22px,3.55vh,35px); gap: 8px; color: var(--teal) }
+.result-label h2 { font: 620 14px/1.45 Inter, sans-serif; letter-spacing: -.015em }
+.result-label span { color: var(--quiet); font-size: 12px; letter-spacing: -.01em; display: inline-flex; align-items: center; gap: 9px }
+.result-label span::before { content: ''; width: 3px; height: 3px; border-radius: 100%; background: #97aebd }
+.result-label.conflict { color: #a4590d }
+.result-label.empty { color: #566883 }
+.summary { font-size: clamp(15px,1.08vw,18px); margin-top: 10px; color: #2a3d51; line-height: 1.69; letter-spacing: -.011em; white-space: pre-line }
+.summary strong { font-weight: 660; white-space: nowrap; color: var(--ink) }
+.citation,.source-n {
+  font-size: 11.5px; font-weight: 660; line-height: 19px; color: var(--teal); background: #def3ee;
+  border-radius: 5px; flex-shrink: 0; width: 19px; text-align: center; vertical-align: .15em;
+}
+.citation:hover { background: var(--teal); color: white }
+.comparison {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr; margin-top: 20px;
+  border: 1px solid #d6e3e6; border-radius: 13px; background: linear-gradient(105deg,#f7f9fc 13%, #edf9f6 100%);
+}
+.comparison button { display: grid; align-content: center; justify-items: start; text-align: left; padding: 16px 24px; border-radius: 12px; color: #526679; letter-spacing: -.01em }
+.comparison button:nth-child(2) { justify-items: end; text-align: right; color: var(--teal) }
+.comparison button span { font-size: 12.5px; font-weight: 560; max-width: 80% }
+.comparison button:hover { background-color: #137d7709 }
+.comparison button strong { font: 790 34px/1.25 var(--body); letter-spacing: -.045em; margin: 3px 0 4px; white-space: nowrap }
+.comparison button strong em { font: 660 17px/1 var(--body); letter-spacing: -.025em }
+.comparison button small { font-size: 11.5px; color: #617486; letter-spacing: .015em }
+.transition { display: grid; justify-items: center; color: var(--teal); gap: 2px; position: absolute; top: 50%; left: 50%; width: 27%; transform: translate(-50%,-50%); pointer-events: none }
+.transition svg:not(.lucide) { width: 100%; max-width: 166px }
+.transition strong { font: 610 12px/1.5 Inter, sans-serif; white-space: nowrap }
+.comparison.warning { background: #fffbf3; border-color: #f0dfbb }
+.comparison.warning button,.comparison.warning .transition { color: #9b550f }
+.source-title { margin: clamp(17px,2.8vh,34px) 0 12px; font: 610 14.5px/1.4 Inter,sans-serif; letter-spacing: -.017em }
+.source-title span { font-size: 11px; margin-left: 3px; vertical-align: .1em; padding: 2px 6px }
+.sources { display: grid; gap: 8px }
+.source {
+  display: flex; align-items: center; gap: 13px; padding: 12px 14px;
+  text-align: left; border: 1px solid var(--line); border-radius: 10px;
+}
+.source.current,.source:hover { border-color: #7bc9bb; background: #f3fbf9 }
+.source.current .source-n { color: white; background-color: #10887b }
+.source:not(.current) .source-n { color: #556a7e; background: #eef2f7 }
+.source-name b { font-size: 13.5px; letter-spacing: -.008em; line-height: 1.35 }
+.source-name small { letter-spacing: .003em; margin-top: 3px }
+.source>svg { margin-left: auto; color: #8699a9 }
+.source.current>svg { color: var(--teal) }
+.file-icon {
+  width: 27px; height: 32px; border: 1px solid #adc3e3; border-radius: 5px; flex: none; background-color: #edf4ff;
+  color: #4674b8; text-align: center; font-size: 8px; font-weight: 720; letter-spacing: .02em; padding-top: 12px;
+  text-transform: uppercase; position: relative;
+}
+.file-icon::after { content: ''; position: absolute; top: -1px; right: -1px; width: 8px; height: 8px; border-left: 1px solid #adc3e3; border-bottom: 1px solid #adc3e3; border-radius: 0 0 0 3px; background: #d9e8ff }
+.file-icon.pdf { color: #c5433e; background-color: #fff2ef; font-size: 9px; border-color: #f2aea7 }
+.file-icon.pdf::after { border-color: #f2aea7; background-color: #ffdcd8 }
+.answer-actions { display: flex; align-items: center; color: var(--quiet); font-size: 12px; gap: 1px; margin-top: 12px }
+.answer-actions>span { margin-right: 8px }
+.answer-actions .icon svg { width: 16px; height: 16px }
+.answer-actions i { margin-inline: 5px; height: 15px }
+.rank { display: flex; align-items: center; gap: 6px; padding-block: 8px; margin-left: auto }
+.rank:hover { color: var(--teal) }
+.composer { position: relative; padding-bottom: max(16px,env(safe-area-inset-bottom)); padding-top: 10px }
+.composer:before { position: absolute; content: ''; inset: -14px 0 100% 0; background: linear-gradient(0deg,#ffffff,#ffffff00); pointer-events: none }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 11px }
+.examples button {
+  color: #53677c; font-weight: 480; font-size: 12px; padding: 6px 10px; line-height: 1.35;
+  display: inline-flex; align-items: center; gap: 5px; border-radius: 17px; border: 1px solid var(--line);
+}
+.examples button:hover { background-color: var(--tint); border-color: #9cdacd; color: var(--teal) }
+.examples svg { color: #8396a8 }
+.composer form {
+  display: flex; align-items: center; gap: 12px; border: 1px solid #bdcdd9;
+  border-radius: 14px; box-shadow: 0 2px 4px #162a3e08,0 4px 14px #162a3e06;
+  padding: 10px 10px 10px 16px; background: white; color: var(--ink);
+}
+.composer form:focus-within { border-color: #15887c; box-shadow: 0 0 0 3px #148d8112 }
+.composer form>svg { color: #879aae }
+.composer textarea { width: 100%; min-width: 0; outline: 0; resize: none; color: var(--ink); line-height: 1.5; max-height: min(108px,22dvh); font-size: 14px }
+.composer textarea::placeholder,.filter input::placeholder { color: #74869b }
+.send { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background-color: var(--teal); color: #fff }
+.send:disabled { background-color: #168e80 }
+.send:hover:enabled { background-color: #075e55 }
+.send svg { stroke-width: 2 }
+.composer p { color: #728296; font-size: 11.5px; text-align: center; letter-spacing: -.008em; margin: 11px 0 0 }
+@media (min-width:900px) and (max-width:1199px),(max-width:520px) {
+  .comparison button { padding: 14px 17px }
+  .comparison button strong { font-size: 29px }
+  .comparison button strong em { font-size: 14px }
+  .comparison button span { max-width: 88%; font-size: 12px }
+  .source { gap: 9px; padding: 10px }
+  .source-name b { font-size: 13px }
+  .examples button { font-size: 11px; padding: 7px 9px }
+  .examples { gap: 5px }
+  .result-label h2 { font-size: 13px }
+  .result-label span { font-size: 11px }
+  .summary { font-size: 14.5px }
+  .composer form { padding: 8px 8px 8px 13px }
+  .composer form>svg { display: none }
+}
+@media (min-width:900px) and (max-width:1020px),(max-width:400px) {
+  .source .file-icon,.examples svg { display: none }
+  .examples button { font-size: 11px; padding: 8px 9px }
+}
+@media (max-width:899px) {
+  .composer textarea { font-size: 16px }
+  .composer textarea::placeholder { font-size: 14px }
+  .composer p { font-size: 10.5px; margin-top: 9px }
+  .result-label { margin-top: 19px }
+  .composer { padding-bottom: max(10px,env(safe-area-inset-bottom)) }
+  .answer-actions .icon { width: 38px; height: 38px }
+}
+@media (max-height:800px) {
+  .analysis { padding-top: 21px; padding-bottom: 14px }
+  .result-label { margin-top: 18px }
+  .comparison { margin-top: 14px }
+  .comparison button { padding-block: 11px }
+  .source-title { margin-block: 16px 8px }
+  .source { padding-block: 9px }
+  .composer { padding-top: 5px; padding-bottom: max(9px,env(safe-area-inset-bottom)) }
+  .composer p { margin-top: 7px }
+  .answer-actions { margin-top: 7px }
+}
+@media (max-height:540px) {
+  .examples,.composer p { display: none }
+}
+.alternatives { margin-top: 40px; max-width: 590px }
+.alternatives h3 { margin-bottom: 10px }
+.alternatives button {
+  width: 100%; text-align: left; color: var(--text); padding: 14px 4px; border-bottom: 1px solid var(--line);
+  display: flex; gap: 8px; align-items: center; justify-content: space-between;
+}
+.alternatives button:hover { color: var(--teal) }
+.alternatives svg { color: var(--teal) }
+@media (min-width:900px) and (max-width:1320px),(max-width:610px) {
+  .examples { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; gap: 5px }
+  .examples button { font-size: 11.5px; padding-inline: 10px }
+  .examples button:focus-visible { outline-offset: -3px }
+  .examples svg { display: none }
+}
+@media (min-width:900px) and (max-width:1060px),(max-width:460px) {
+  .examples button { font-size: 10.8px; padding-inline: 7px }
+}
+@media (min-width:900px) and (max-width:970px) {
+  .examples button { padding-inline: 4px; font-size: 10.6px }
+}
+@media (min-width:1050px) and (max-height:756px) {
+  .analysis h1 { font-size: 21.5px; line-height: 1.23 }
+  .analysis { padding-block: 16px 9px }
+  .summary { margin-top: 7px; line-height: 1.57 }
+  .comparison { margin-top: 12px }
+  .comparison button { padding-block: 9px }
+  .source { padding-block: 8px }
+  .composer form { padding-block: 7px }
+}
+.brand-small { display: flex; gap: 6px; align-items: center; font: 780 17px/1 var(--body); color: var(--ink); letter-spacing: -.035em }
+.brand-small img { width: 25px }
+@media (min-height:541px) and (max-width:465px) {
+  .examples { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; margin-bottom: 8px }
+  .examples button { justify-content: center; gap: 5px; font-size: 11.5px; padding: 7px; border-radius: 10px }
+  .examples button:last-child { display: inline-flex }
+  .examples button svg { display: block }
+}
+@media (max-width:355px) {
+  .examples button svg { display: none }
+  .composer textarea::placeholder { font-size: 12px }
+  .composer p { font-size: 9.8px }
+  .result-label { gap: 6px }
+  .result-label span { font-size: 10px }
+}
+
+.data-divider { height: 52px; width: 1px; background: #cadfdf }
