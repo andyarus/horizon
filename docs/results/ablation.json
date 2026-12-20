@@ -1,0 +1,1633 @@
+{
+  "n": 37,
+  "metrics": {
+    "bm25": {
+      "recall": 0.9324,
+      "rr": 0.8964
+    },
+    "bge_m3": {
+      "recall": 1.0,
+      "rr": 0.9459
+    },
+    "rrf": {
+      "recall": 0.9865,
+      "rr": 0.9347
+    },
+    "light": {
+      "recall": 1.0,
+      "rr": 0.9865
+    },
+    "hybrid": {
+      "recall": 1.0,
+      "rr": 0.9865
+    }
+  },
+  "results": [
+    {
+      "question": "Как изменился предел устьевого давления скважины 214 между редакциями регламента?",
+      "gold": [
+        "reg214v2-limit",
+        "reg214v1-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v1-term",
+          "reg214v2-term"
+        ],
+        "bge_m3": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-scope",
+          "reg214v1-scope"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-scope",
+          "reg217v1-term"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v2-scope"
+        ]
+      }
+    },
+    {
+      "question": "Сравни последний замер устьевого давления на скважине 214 с действующим пределом",
+      "gold": [
+        "test214-pressure",
+        "reg214v2-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-entry",
+          "reg214v1-entry"
+        ],
+        "bge_m3": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "test214-pressure",
+          "reg217v1-limit",
+          "reg214v1-scope"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "reg214v1-scope"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "test214-pressure",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "test214-pressure",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test217-pressure"
+        ]
+      }
+    },
+    {
+      "question": "Какой дебит жидкости зафиксирован на скважине 214 18 ноября 2026 года?",
+      "gold": [
+        "flow214-rate",
+        "log214-rate"
+      ],
+      "ranking": {
+        "bm25": [
+          "flow214-rate",
+          "log214-rate",
+          "flow217-rate",
+          "flow214-method",
+          "flow214-period"
+        ],
+        "bge_m3": [
+          "log214-rate",
+          "flow214-rate",
+          "test214-temp",
+          "flow214-water",
+          "flow217-rate"
+        ],
+        "rrf": [
+          "flow214-rate",
+          "log214-rate",
+          "flow217-rate",
+          "flow214-water",
+          "test214-reservoir"
+        ],
+        "light": [
+          "flow214-rate",
+          "log214-rate",
+          "flow214-method",
+          "test214-pressure",
+          "test214-reservoir"
+        ],
+        "hybrid": [
+          "flow214-rate",
+          "log214-rate",
+          "flow214-method",
+          "flow214-water",
+          "test214-reservoir"
+        ]
+      }
+    },
+    {
+      "question": "Какой предел устьевого давления скважины 214?",
+      "gold": [
+        "reg214v2-limit",
+        "reg214v1-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-entry",
+          "reg214v1-entry"
+        ],
+        "bge_m3": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "test214-pressure",
+          "reg217v1-limit",
+          "test214-reservoir"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "reg214v1-scope"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg214v2-entry",
+          "reg217v1-limit",
+          "reg214v1-entry"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "reg214v2-scope"
+        ]
+      }
+    },
+    {
+      "question": "Какой лимит давления на устье действует для скважины № 214?",
+      "gold": [
+        "reg214v2-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg217v1-term"
+        ],
+        "bge_m3": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "test214-reservoir"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "reg214v1-scope"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "reg214v2-scope"
+        ]
+      }
+    },
+    {
+      "question": "Какое ограничение устьевого давления было в первой редакции РГ-214?",
+      "gold": [
+        "reg214v1-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v1-term",
+          "reg214v2-term"
+        ],
+        "bge_m3": [
+          "reg214v1-limit",
+          "reg214v2-limit",
+          "reg214v1-scope",
+          "reg214v2-scope",
+          "reg217v1-limit"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v1-term",
+          "reg214v2-term"
+        ],
+        "light": [
+          "reg214v1-limit",
+          "reg214v2-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg214v1-limit",
+          "reg214v2-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v1-term"
+        ]
+      }
+    },
+    {
+      "question": "Предел устьевого давления в редакции 2 регламента РГ-214?",
+      "gold": [
+        "reg214v2-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v1-term",
+          "reg214v2-term"
+        ],
+        "bge_m3": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg214v1-scope",
+          "reg214v2-scope",
+          "reg217v1-limit"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v1-scope"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v2-entry"
+        ]
+      }
+    },
+    {
+      "question": "Какое давление намерили на устье скважины № 214?",
+      "gold": [
+        "test214-pressure"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "test214-pressure",
+          "reg214v2-scope",
+          "reg214v1-scope"
+        ],
+        "bge_m3": [
+          "test214-reservoir",
+          "test214-pressure",
+          "test214-temp",
+          "reg214v2-limit",
+          "reg214v1-limit"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "test214-pressure",
+          "reg214v1-limit",
+          "test214-temp",
+          "reg217v1-limit"
+        ],
+        "light": [
+          "test214-pressure",
+          "reg214v2-limit",
+          "reg214v2-gauge",
+          "reg214v2-scope",
+          "reg214v1-limit"
+        ],
+        "hybrid": [
+          "test214-pressure",
+          "reg214v2-limit",
+          "test214-temp",
+          "reg214v1-limit",
+          "reg214v2-scope"
+        ]
+      }
+    },
+    {
+      "question": "Назови устьевое давление по ГДИ-217.",
+      "gold": [
+        "test217-pressure"
+      ],
+      "ranking": {
+        "bm25": [
+          "test217-pressure",
+          "test217-temp",
+          "test217-method",
+          "test217-reservoir",
+          "test214-pressure"
+        ],
+        "bge_m3": [
+          "test217-pressure",
+          "reg217v1-limit",
+          "reg217v1-scope",
+          "test214-pressure",
+          "reg217v1-gauge"
+        ],
+        "rrf": [
+          "test217-pressure",
+          "reg217v1-limit",
+          "test214-pressure",
+          "test217-reservoir",
+          "reg217v1-scope"
+        ],
+        "light": [
+          "test217-pressure",
+          "test217-temp",
+          "test217-method",
+          "test214-pressure",
+          "test217-reservoir"
+        ],
+        "hybrid": [
+          "test217-pressure",
+          "test217-method",
+          "test217-temp",
+          "test214-pressure",
+          "reg217v1-limit"
+        ]
+      }
+    },
+    {
+      "question": "Какое максимальное устьевое давление по регламенту у скважины 217?",
+      "gold": [
+        "reg217v1-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-entry",
+          "reg217v1-scope"
+        ],
+        "bge_m3": [
+          "reg217v1-limit",
+          "test217-pressure",
+          "reg217v1-scope",
+          "test217-reservoir",
+          "reg214v1-limit"
+        ],
+        "rrf": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-scope",
+          "test217-pressure"
+        ],
+        "light": [
+          "reg217v1-limit",
+          "reg217v1-entry",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-scope"
+        ],
+        "hybrid": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg217v1-scope",
+          "reg214v1-limit",
+          "reg217v1-gauge"
+        ]
+      }
+    },
+    {
+      "question": "До какого давления измеряет манометр МН-214?",
+      "gold": [
+        "gauge214-range"
+      ],
+      "ranking": {
+        "bm25": [
+          "gauge214-range",
+          "gauge214-scope",
+          "gauge214-accuracy",
+          "gauge214-supply",
+          "gauge217-range"
+        ],
+        "bge_m3": [
+          "gauge214-scope",
+          "gauge214-range",
+          "gauge214-accuracy",
+          "reg214v2-gauge",
+          "reg214v1-gauge"
+        ],
+        "rrf": [
+          "gauge214-range",
+          "gauge214-scope",
+          "gauge214-accuracy",
+          "gauge217-range",
+          "gauge217-scope"
+        ],
+        "light": [
+          "gauge214-range",
+          "gauge214-scope",
+          "gauge214-supply",
+          "gauge217-range",
+          "gauge214-notes"
+        ],
+        "hybrid": [
+          "gauge214-range",
+          "gauge214-scope",
+          "gauge214-notes",
+          "gauge217-range",
+          "gauge214-accuracy"
+        ]
+      }
+    },
+    {
+      "question": "Какой класс точности у манометра на скважине 217?",
+      "gold": [
+        "gauge217-accuracy"
+      ],
+      "ranking": {
+        "bm25": [
+          "gauge217-accuracy",
+          "gauge214-accuracy",
+          "gauge217-scope",
+          "gauge217-range",
+          "gauge217-supply"
+        ],
+        "bge_m3": [
+          "gauge217-accuracy",
+          "gauge214-accuracy",
+          "gauge217-range",
+          "gauge217-scope",
+          "test217-temp"
+        ],
+        "rrf": [
+          "gauge217-accuracy",
+          "gauge214-accuracy",
+          "gauge217-scope",
+          "gauge217-range",
+          "test217-context"
+        ],
+        "light": [
+          "gauge217-accuracy",
+          "gauge214-accuracy",
+          "gauge217-supply",
+          "gauge217-range",
+          "gauge217-scope"
+        ],
+        "hybrid": [
+          "gauge217-accuracy",
+          "gauge214-accuracy",
+          "gauge217-scope",
+          "gauge217-range",
+          "test217-context"
+        ]
+      }
+    },
+    {
+      "question": "Верхний предел измерений и класс точности МН-214?",
+      "gold": [
+        "gauge214-range",
+        "gauge214-accuracy"
+      ],
+      "ranking": {
+        "bm25": [
+          "gauge214-range",
+          "gauge214-accuracy",
+          "gauge217-range",
+          "gauge217-accuracy",
+          "gauge214-notes"
+        ],
+        "bge_m3": [
+          "gauge214-accuracy",
+          "gauge214-range",
+          "gauge214-scope",
+          "gauge217-range",
+          "gauge217-accuracy"
+        ],
+        "rrf": [
+          "gauge214-range",
+          "gauge214-accuracy",
+          "gauge217-range",
+          "gauge217-accuracy",
+          "gauge214-notes"
+        ],
+        "light": [
+          "gauge214-range",
+          "gauge214-accuracy",
+          "gauge217-range",
+          "gauge217-accuracy",
+          "gauge214-notes"
+        ],
+        "hybrid": [
+          "gauge214-range",
+          "gauge214-accuracy",
+          "gauge217-range",
+          "gauge214-notes",
+          "gauge217-accuracy"
+        ]
+      }
+    },
+    {
+      "question": "Какое пластовое давление получили на скважине 214?",
+      "gold": [
+        "test214-reservoir"
+      ],
+      "ranking": {
+        "bm25": [
+          "test214-reservoir",
+          "test214-temp",
+          "test214-method",
+          "test217-reservoir",
+          "test217-temp"
+        ],
+        "bge_m3": [
+          "test214-reservoir",
+          "test217-reservoir",
+          "test214-temp",
+          "test214-pressure",
+          "reg214v2-limit"
+        ],
+        "rrf": [
+          "test214-reservoir",
+          "test214-temp",
+          "test217-reservoir",
+          "reg214v2-limit",
+          "test214-pressure"
+        ],
+        "light": [
+          "test214-reservoir",
+          "test214-temp",
+          "test214-method",
+          "test217-reservoir",
+          "reg214v2-scope"
+        ],
+        "hybrid": [
+          "test214-reservoir",
+          "test214-temp",
+          "test217-reservoir",
+          "test214-method",
+          "reg214v2-limit"
+        ]
+      }
+    },
+    {
+      "question": "Какова температура пласта по скважине 217?",
+      "gold": [
+        "test217-temp"
+      ],
+      "ranking": {
+        "bm25": [
+          "test217-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo217-permeability",
+          "test217-method"
+        ],
+        "bge_m3": [
+          "test217-temp",
+          "test217-reservoir",
+          "test214-temp",
+          "geo217-porosity",
+          "geo217-thickness"
+        ],
+        "rrf": [
+          "test217-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo217-permeability",
+          "test214-temp"
+        ],
+        "light": [
+          "test217-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "test217-method",
+          "geo217-permeability"
+        ],
+        "hybrid": [
+          "test217-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo217-permeability",
+          "geo217-scope"
+        ]
+      }
+    },
+    {
+      "question": "Какие пластовые давление и температура у скважины 214?",
+      "gold": [
+        "test214-reservoir",
+        "test214-temp"
+      ],
+      "ranking": {
+        "bm25": [
+          "test214-temp",
+          "test214-method",
+          "test217-temp",
+          "test217-method",
+          "test214-reservoir"
+        ],
+        "bge_m3": [
+          "test214-temp",
+          "test214-reservoir",
+          "test217-temp",
+          "test217-reservoir",
+          "test214-pressure"
+        ],
+        "rrf": [
+          "test214-temp",
+          "test217-temp",
+          "test214-reservoir",
+          "test217-reservoir",
+          "test214-method"
+        ],
+        "light": [
+          "test214-temp",
+          "test214-reservoir",
+          "test214-method",
+          "test217-temp",
+          "test217-reservoir"
+        ],
+        "hybrid": [
+          "test214-temp",
+          "test214-reservoir",
+          "test217-temp",
+          "test214-method",
+          "test217-reservoir"
+        ]
+      }
+    },
+    {
+      "question": "Каковы дебит жидкости и обводнённость скважины 217?",
+      "gold": [
+        "flow217-rate",
+        "flow217-water"
+      ],
+      "ranking": {
+        "bm25": [
+          "flow217-rate",
+          "flow214-rate",
+          "log214-rate",
+          "flow217-water",
+          "flow217-period"
+        ],
+        "bge_m3": [
+          "flow217-rate",
+          "flow217-water",
+          "test217-reservoir",
+          "geo217-porosity",
+          "test217-temp"
+        ],
+        "rrf": [
+          "flow217-rate",
+          "flow217-water",
+          "flow214-rate",
+          "log214-rate",
+          "geo217-porosity"
+        ],
+        "light": [
+          "flow217-rate",
+          "flow217-water",
+          "flow214-rate",
+          "log214-rate",
+          "flow217-method"
+        ],
+        "hybrid": [
+          "flow217-rate",
+          "flow217-water",
+          "flow214-rate",
+          "log214-rate",
+          "flow217-method"
+        ]
+      }
+    },
+    {
+      "question": "Какая доля воды в продукции скважины № 214?",
+      "gold": [
+        "flow214-water"
+      ],
+      "ranking": {
+        "bm25": [
+          "flow214-method",
+          "flow217-method",
+          "flow214-water",
+          "log214-basis",
+          "flow217-water"
+        ],
+        "bge_m3": [
+          "flow214-water",
+          "flow214-rate",
+          "log214-rate",
+          "flow217-water",
+          "test214-temp"
+        ],
+        "rrf": [
+          "flow214-water",
+          "flow217-water",
+          "flow214-method",
+          "geo214-porosity",
+          "geo214-thickness"
+        ],
+        "light": [
+          "flow214-water",
+          "flow214-method",
+          "log214-basis",
+          "flow217-water",
+          "geo214-permeability"
+        ],
+        "hybrid": [
+          "flow214-water",
+          "flow214-method",
+          "flow217-water",
+          "log214-basis",
+          "geo214-porosity"
+        ]
+      }
+    },
+    {
+      "question": "Сколько жидкости за сутки дала скважина 214 по сменному журналу?",
+      "gold": [
+        "log214-rate"
+      ],
+      "ranking": {
+        "bm25": [
+          "log214-rate",
+          "log214-scope",
+          "flow214-period",
+          "flow214-rate",
+          "log214-basis"
+        ],
+        "bge_m3": [
+          "log214-rate",
+          "flow214-rate",
+          "flow214-water",
+          "test214-temp",
+          "work214-duration"
+        ],
+        "rrf": [
+          "log214-rate",
+          "flow214-rate",
+          "log214-scope",
+          "log214-basis",
+          "log214-check"
+        ],
+        "light": [
+          "log214-rate",
+          "flow214-rate",
+          "log214-scope",
+          "flow214-method",
+          "log214-basis"
+        ],
+        "hybrid": [
+          "log214-rate",
+          "flow214-rate",
+          "log214-scope",
+          "log214-basis",
+          "log214-check"
+        ]
+      }
+    },
+    {
+      "question": "Дебит жидкости по данным замерной установки ЗУ-214 за 18.11.2026?",
+      "gold": [
+        "flow214-rate"
+      ],
+      "ranking": {
+        "bm25": [
+          "flow214-rate",
+          "flow217-rate",
+          "log214-rate",
+          "flow214-input",
+          "flow214-water"
+        ],
+        "bge_m3": [
+          "flow214-rate",
+          "log214-rate",
+          "flow217-rate",
+          "test214-pressure",
+          "flow214-water"
+        ],
+        "rrf": [
+          "flow214-rate",
+          "flow217-rate",
+          "log214-rate",
+          "flow214-water",
+          "flow214-input"
+        ],
+        "light": [
+          "flow214-rate",
+          "log214-rate",
+          "flow214-input",
+          "flow214-water",
+          "test214-pressure"
+        ],
+        "hybrid": [
+          "flow214-rate",
+          "log214-rate",
+          "flow214-input",
+          "flow214-water",
+          "flow214-method"
+        ]
+      }
+    },
+    {
+      "question": "Совпадает ли дебит жидкости в журнале и отчёте по скважине 214?",
+      "gold": [
+        "flow214-rate",
+        "log214-rate"
+      ],
+      "ranking": {
+        "bm25": [
+          "log214-rate",
+          "flow214-rate",
+          "flow217-rate",
+          "gauge214-scope",
+          "flow214-reconcile"
+        ],
+        "bge_m3": [
+          "log214-rate",
+          "flow214-rate",
+          "log214-basis",
+          "flow214-method",
+          "flow214-water"
+        ],
+        "rrf": [
+          "log214-rate",
+          "flow214-rate",
+          "flow217-rate",
+          "flow214-method",
+          "reg214v2-scope"
+        ],
+        "light": [
+          "log214-rate",
+          "flow214-rate",
+          "reg214v2-scope",
+          "flow214-reconcile",
+          "flow217-rate"
+        ],
+        "hybrid": [
+          "log214-rate",
+          "flow214-rate",
+          "flow214-method",
+          "flow217-rate",
+          "reg214v2-scope"
+        ]
+      }
+    },
+    {
+      "question": "Укажи эффективную толщину пласта СВ-3 в скважине 214.",
+      "gold": [
+        "geo214-thickness"
+      ],
+      "ranking": {
+        "bm25": [
+          "geo214-thickness",
+          "geo217-thickness",
+          "geo214-method",
+          "geo217-method",
+          "geo214-porosity"
+        ],
+        "bge_m3": [
+          "geo214-thickness",
+          "geo217-thickness",
+          "geo214-permeability",
+          "geo214-porosity",
+          "geo217-permeability"
+        ],
+        "rrf": [
+          "geo214-thickness",
+          "geo217-thickness",
+          "geo214-method",
+          "geo214-permeability",
+          "geo214-porosity"
+        ],
+        "light": [
+          "geo214-thickness",
+          "geo214-method",
+          "geo217-thickness",
+          "geo214-porosity",
+          "geo214-permeability"
+        ],
+        "hybrid": [
+          "geo214-thickness",
+          "geo214-method",
+          "geo217-thickness",
+          "geo214-permeability",
+          "geo214-porosity"
+        ]
+      }
+    },
+    {
+      "question": "Какова пористость коллектора по скважине 217?",
+      "gold": [
+        "geo217-porosity"
+      ],
+      "ranking": {
+        "bm25": [
+          "geo217-method",
+          "geo217-porosity",
+          "geo217-thickness",
+          "geo214-method",
+          "geo217-permeability"
+        ],
+        "bge_m3": [
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo217-method",
+          "geo217-permeability",
+          "flow217-water"
+        ],
+        "rrf": [
+          "geo217-method",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo217-permeability",
+          "geo214-method"
+        ],
+        "light": [
+          "geo217-porosity",
+          "geo217-method",
+          "geo217-thickness",
+          "geo217-permeability",
+          "geo214-porosity"
+        ],
+        "hybrid": [
+          "geo217-porosity",
+          "geo217-method",
+          "geo217-thickness",
+          "geo217-permeability",
+          "geo214-porosity"
+        ]
+      }
+    },
+    {
+      "question": "Чему равна проницаемость по керну скважины № 214?",
+      "gold": [
+        "geo214-permeability"
+      ],
+      "ranking": {
+        "bm25": [
+          "geo214-permeability",
+          "geo214-method",
+          "geo217-method",
+          "geo217-permeability",
+          "geo214-link"
+        ],
+        "bge_m3": [
+          "geo214-permeability",
+          "geo217-permeability",
+          "geo214-method",
+          "geo214-porosity",
+          "geo214-link"
+        ],
+        "rrf": [
+          "geo214-permeability",
+          "geo214-method",
+          "geo217-permeability",
+          "geo214-link",
+          "geo217-method"
+        ],
+        "light": [
+          "geo214-permeability",
+          "geo214-method",
+          "geo217-permeability",
+          "geo214-link",
+          "flow214-water"
+        ],
+        "hybrid": [
+          "geo214-permeability",
+          "geo214-method",
+          "geo217-permeability",
+          "geo214-link",
+          "geo214-porosity"
+        ]
+      }
+    },
+    {
+      "question": "Каковы пористость и проницаемость пласта СВ-3 в скважине 217?",
+      "gold": [
+        "geo217-porosity",
+        "geo217-permeability"
+      ],
+      "ranking": {
+        "bm25": [
+          "geo217-porosity",
+          "geo217-permeability",
+          "geo217-method",
+          "geo214-porosity",
+          "geo214-method"
+        ],
+        "bge_m3": [
+          "geo217-permeability",
+          "geo217-porosity",
+          "geo217-thickness",
+          "geo214-permeability",
+          "geo214-porosity"
+        ],
+        "rrf": [
+          "geo217-porosity",
+          "geo217-permeability",
+          "geo214-porosity",
+          "geo217-method",
+          "geo217-thickness"
+        ],
+        "light": [
+          "geo217-porosity",
+          "geo217-permeability",
+          "geo217-method",
+          "geo214-porosity",
+          "geo214-permeability"
+        ],
+        "hybrid": [
+          "geo217-porosity",
+          "geo217-permeability",
+          "geo217-method",
+          "geo214-porosity",
+          "geo214-permeability"
+        ]
+      }
+    },
+    {
+      "question": "Как долго проверяли канал на скважине 214?",
+      "gold": [
+        "work214-duration"
+      ],
+      "ranking": {
+        "bm25": [
+          "work214-duration",
+          "test214-method",
+          "test214-temp",
+          "work214-scope",
+          "work214-handover"
+        ],
+        "bge_m3": [
+          "work214-duration",
+          "test214-site",
+          "work214-handover",
+          "work214-scope",
+          "work214-work"
+        ],
+        "rrf": [
+          "work214-duration",
+          "work214-handover",
+          "work214-scope",
+          "test214-method",
+          "test214-temp"
+        ],
+        "light": [
+          "work214-duration",
+          "work214-scope",
+          "work214-handover",
+          "gauge214-spec",
+          "gauge214-supply"
+        ],
+        "hybrid": [
+          "work214-duration",
+          "work214-handover",
+          "work214-scope",
+          "test214-method",
+          "test214-temp"
+        ]
+      }
+    },
+    {
+      "question": "Продолжительность работ по ЖР-214 за 17.11.2026?",
+      "gold": [
+        "work214-duration"
+      ],
+      "ranking": {
+        "bm25": [
+          "work214-duration",
+          "work214-scope",
+          "work214-work",
+          "work214-handover",
+          "reg214v2-gauge"
+        ],
+        "bge_m3": [
+          "work214-duration",
+          "log214-scope",
+          "work214-scope",
+          "work214-handover",
+          "flow214-input"
+        ],
+        "rrf": [
+          "work214-duration",
+          "work214-scope",
+          "work214-handover",
+          "work214-work",
+          "reg214v1-term"
+        ],
+        "light": [
+          "work214-duration",
+          "work214-scope",
+          "work214-work",
+          "work214-handover",
+          "flow214-water"
+        ],
+        "hybrid": [
+          "work214-duration",
+          "work214-scope",
+          "work214-handover",
+          "work214-work",
+          "flow214-input"
+        ]
+      }
+    },
+    {
+      "question": "Сравни устьевое давление по замерам на скважинах 214 и 217.",
+      "gold": [
+        "test214-pressure",
+        "test217-pressure"
+      ],
+      "ranking": {
+        "bm25": [
+          "test217-pressure",
+          "test214-pressure",
+          "reg217v1-limit",
+          "reg217v1-scope",
+          "reg217v1-entry"
+        ],
+        "bge_m3": [
+          "test217-pressure",
+          "test214-pressure",
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "test217-reservoir"
+        ],
+        "rrf": [
+          "test217-pressure",
+          "test214-pressure",
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg217v1-scope"
+        ],
+        "light": [
+          "test214-pressure",
+          "test217-pressure",
+          "reg217v1-verify",
+          "reg217v1-entry",
+          "reg214v2-verify"
+        ],
+        "hybrid": [
+          "test217-pressure",
+          "test214-pressure",
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg217v1-scope"
+        ]
+      }
+    },
+    {
+      "question": "Сопоставь пористость пласта СВ-3 по скважинам 214 и 217.",
+      "gold": [
+        "geo214-porosity",
+        "geo217-porosity"
+      ],
+      "ranking": {
+        "bm25": [
+          "geo217-porosity",
+          "geo214-porosity",
+          "geo217-thickness",
+          "geo217-method",
+          "geo217-permeability"
+        ],
+        "bge_m3": [
+          "geo214-porosity",
+          "geo217-porosity",
+          "geo214-permeability",
+          "geo217-permeability",
+          "geo214-thickness"
+        ],
+        "rrf": [
+          "geo217-porosity",
+          "geo214-porosity",
+          "geo217-thickness",
+          "geo217-permeability",
+          "geo214-thickness"
+        ],
+        "light": [
+          "geo214-porosity",
+          "geo217-porosity",
+          "geo217-method",
+          "geo214-method",
+          "geo217-permeability"
+        ],
+        "hybrid": [
+          "geo214-porosity",
+          "geo217-porosity",
+          "geo217-method",
+          "geo214-method",
+          "geo217-thickness"
+        ]
+      }
+    },
+    {
+      "question": "Сравни текущие пределы устьевого давления скважин № 214 и № 217.",
+      "gold": [
+        "reg214v2-limit",
+        "reg217v1-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-entry",
+          "gauge217-range"
+        ],
+        "bge_m3": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "test217-pressure",
+          "reg214v1-limit",
+          "test214-pressure"
+        ],
+        "rrf": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "test217-pressure",
+          "reg217v1-scope"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg217v1-limit",
+          "reg214v1-limit",
+          "reg217v1-entry",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "test217-pressure",
+          "reg217v1-scope"
+        ]
+      }
+    },
+    {
+      "question": "Какой верхний предел измерений указан в паспорте ПС-217?",
+      "gold": [
+        "gauge217-range"
+      ],
+      "ranking": {
+        "bm25": [
+          "gauge217-range",
+          "gauge214-range",
+          "gauge217-notes",
+          "gauge217-spec",
+          "reg217v1-gauge"
+        ],
+        "bge_m3": [
+          "gauge217-range",
+          "gauge217-scope",
+          "gauge217-notes",
+          "gauge214-range",
+          "reg217v1-limit"
+        ],
+        "rrf": [
+          "gauge217-range",
+          "gauge214-range",
+          "gauge217-notes",
+          "gauge217-spec",
+          "reg217v1-gauge"
+        ],
+        "light": [
+          "gauge217-range",
+          "gauge214-range",
+          "gauge217-notes",
+          "gauge217-spec",
+          "reg217v1-gauge"
+        ],
+        "hybrid": [
+          "gauge217-range",
+          "gauge214-range",
+          "gauge217-notes",
+          "gauge217-spec",
+          "reg217v1-gauge"
+        ]
+      }
+    },
+    {
+      "question": "В ноябрьской редакции РГ-214 сколько МПа допускается на устье?",
+      "gold": [
+        "reg214v2-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v1-term",
+          "reg214v2-term"
+        ],
+        "bge_m3": [
+          "reg214v1-limit",
+          "reg214v2-limit",
+          "reg217v1-limit",
+          "reg214v1-scope",
+          "reg214v2-scope"
+        ],
+        "rrf": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-term",
+          "reg214v1-scope"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg214v2-term",
+          "test214-pressure",
+          "reg214v2-scope"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg214v2-term",
+          "reg214v2-scope",
+          "test214-pressure"
+        ]
+      }
+    },
+    {
+      "question": "Какой был предел давления на устье скв. 214 на 15 октября 2026 года?",
+      "gold": [
+        "reg214v1-limit"
+      ],
+      "ranking": {
+        "bm25": [
+          "reg217v1-limit",
+          "reg214v1-limit",
+          "reg214v2-limit",
+          "work214-duration",
+          "test214-pressure"
+        ],
+        "bge_m3": [
+          "reg214v1-limit",
+          "reg214v2-limit",
+          "test214-pressure",
+          "reg217v1-limit",
+          "test214-reservoir"
+        ],
+        "rrf": [
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "reg214v2-limit",
+          "test214-pressure",
+          "test217-pressure"
+        ],
+        "light": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "reg214v2-entry"
+        ],
+        "hybrid": [
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "test214-pressure",
+          "test214-temp"
+        ]
+      }
+    },
+    {
+      "question": "Скв. № 217 — сколько процентов воды в добытой жидкости?",
+      "gold": [
+        "flow217-water"
+      ],
+      "ranking": {
+        "bm25": [
+          "flow217-method",
+          "flow217-rate",
+          "flow214-method",
+          "log214-rate",
+          "flow214-rate"
+        ],
+        "bge_m3": [
+          "flow217-water",
+          "flow217-method",
+          "flow217-rate",
+          "geo217-porosity",
+          "flow214-method"
+        ],
+        "rrf": [
+          "flow217-method",
+          "flow217-rate",
+          "flow214-method",
+          "flow217-water",
+          "geo217-porosity"
+        ],
+        "light": [
+          "flow217-water",
+          "flow217-method",
+          "flow217-rate",
+          "geo217-porosity",
+          "geo217-permeability"
+        ],
+        "hybrid": [
+          "flow217-water",
+          "flow217-method",
+          "flow217-rate",
+          "geo217-porosity",
+          "geo217-thickness"
+        ]
+      }
+    },
+    {
+      "question": "Какую температуру пласта зафиксировали в скв. 214 и 217?",
+      "gold": [
+        "test214-temp",
+        "test217-temp"
+      ],
+      "ranking": {
+        "bm25": [
+          "test217-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo217-permeability",
+          "test217-method"
+        ],
+        "bge_m3": [
+          "test214-temp",
+          "test217-temp",
+          "test217-reservoir",
+          "test214-reservoir",
+          "geo214-porosity"
+        ],
+        "rrf": [
+          "test217-temp",
+          "test214-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo214-porosity"
+        ],
+        "light": [
+          "test217-temp",
+          "test214-temp",
+          "test217-method",
+          "geo217-porosity",
+          "geo217-thickness"
+        ],
+        "hybrid": [
+          "test217-temp",
+          "test214-temp",
+          "geo217-thickness",
+          "geo217-porosity",
+          "geo214-porosity"
+        ]
+      }
+    },
+    {
+      "question": "Сопоставь паспортный предел измерений МН-214 с фактическим давлением на устье этой скважины.",
+      "gold": [
+        "gauge214-range",
+        "test214-pressure"
+      ],
+      "ranking": {
+        "bm25": [
+          "gauge214-range",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "gauge217-range",
+          "reg217v1-limit"
+        ],
+        "bge_m3": [
+          "gauge214-range",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "gauge214-scope",
+          "test214-pressure"
+        ],
+        "rrf": [
+          "gauge214-range",
+          "reg214v2-limit",
+          "reg214v1-limit",
+          "reg217v1-limit",
+          "gauge214-scope"
+        ],
+        "light": [
+          "gauge214-range",
+          "test214-pressure",
+          "reg214v2-entry",
+          "gauge217-range",
+          "reg214v1-entry"
+        ],
+        "hybrid": [
+          "gauge214-range",
+          "test214-pressure",
+          "reg214v2-limit",
+          "gauge214-scope",
+          "gauge214-notes"
+        ]
+      }
+    },
+    {
+      "question": "За 18.11.2026 по 214-й скважине нужны обе записи о суточном дебите жидкости.",
+      "gold": [
+        "flow214-rate",
+        "log214-rate"
+      ],
+      "ranking": {
+        "bm25": [
+          "log214-rate",
+          "flow214-rate",
+          "flow217-rate",
+          "flow214-input",
+          "flow214-water"
+        ],
+        "bge_m3": [
+          "log214-rate",
+          "flow214-rate",
+          "flow217-rate",
+          "flow214-input",
+          "work214-duration"
+        ],
+        "rrf": [
+          "log214-rate",
+          "flow214-rate",
+          "flow217-rate",
+          "flow214-input",
+          "flow214-water"
+        ],
+        "light": [
+          "log214-rate",
+          "flow214-rate",
+          "flow214-input",
+          "flow214-water",
+          "test214-temp"
+        ],
+        "hybrid": [
+          "log214-rate",
+          "flow214-rate",
+          "flow214-input",
+          "flow214-water",
+          "test214-temp"
+        ]
+      }
+    }
+  ]
+}

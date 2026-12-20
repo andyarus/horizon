@@ -1,0 +1,182 @@
+{
+  "health": {
+    "status": "ok",
+    "mode": "full",
+    "indexed": true,
+    "documents": 13
+  },
+  "requests": [
+    {
+      "status": "conflict",
+      "selected": [
+        "reg214v2-limit",
+        "reg214v1-limit"
+      ],
+      "ranked": [
+        "reg214v2-limit",
+        "reg214v1-limit",
+        "reg217v1-limit",
+        "reg214v2-term",
+        "reg214v2-scope"
+      ],
+      "summary": "Для скважины 214 предел устьевого давления изменили с 16 МПа [2] до 14 МПа [1]. Действует редакция 2 от 01.11.2026 [1].",
+      "mode": "extract",
+      "retrieval": "hybrid",
+      "question": "Как изменился предел устьевого давления скважины 214 между редакциями регламента?",
+      "ms": 336.9
+    },
+    {
+      "status": "answer",
+      "selected": [
+        "test214-pressure",
+        "reg214v2-limit"
+      ],
+      "ranked": [
+        "reg214v2-limit",
+        "test214-pressure",
+        "reg214v1-limit",
+        "reg217v1-limit",
+        "test217-pressure"
+      ],
+      "summary": "На скважине 214 измерили 12,6 МПа [1]. Это на 1,4 МПа ниже действующего предела 14 МПа [2].",
+      "mode": "extract",
+      "retrieval": "hybrid",
+      "question": "Сравни последний замер устьевого давления на скважине 214 с действующим пределом",
+      "ms": 305.5
+    },
+    {
+      "status": "conflict",
+      "selected": [
+        "flow214-rate",
+        "log214-rate"
+      ],
+      "ranked": [
+        "flow214-rate",
+        "log214-rate",
+        "flow214-method",
+        "flow214-water",
+        "test214-reservoir"
+      ],
+      "summary": "За 18.11.2026 источники указывают разный дебит жидкости на скважине 214. В документе ЗУ-214 указано 86 м³/сут [1], в СЖ-214 — 92 м³/сут [2]. Без сверки с первичной записью выбрать одно значение нельзя.",
+      "mode": "extract",
+      "retrieval": "hybrid",
+      "question": "Какой дебит жидкости зафиксирован на скважине 214 18 ноября 2026 года?",
+      "ms": 327.7
+    },
+    {
+      "status": "insufficient",
+      "selected": [],
+      "ranked": [
+        "test214-reservoir",
+        "geo214-thickness",
+        "flow214-water",
+        "test214-temp",
+        "log214-rate"
+      ],
+      "summary": "В документах недостаточно данных для ответа. Уточните объект или добавьте источник с нужными сведениями.",
+      "mode": "extract",
+      "retrieval": "hybrid",
+      "question": "Сколько стоил ремонт скважины 214?",
+      "ms": 244.4
+    },
+    {
+      "status": "answer",
+      "selected": [
+        "geo217-porosity",
+        "geo217-permeability"
+      ],
+      "ranked": [
+        "geo217-porosity",
+        "geo217-permeability",
+        "geo217-method",
+        "geo214-porosity",
+        "geo214-permeability"
+      ],
+      "summary": "Скважина № 217, пористость — 16,8 % [1]. Скважина № 217, проницаемость — 89 мД [2].",
+      "mode": "llm",
+      "retrieval": "hybrid",
+      "model": "qwen3:4b",
+      "question": "Каковы пористость и проницаемость пласта СВ-3 в скважине 217?",
+      "ms": 21381.5
+    },
+    {
+      "status": "answer",
+      "selected": [
+        "flow214-water"
+      ],
+      "ranked": [
+        "flow214-water",
+        "flow214-method",
+        "flow217-water",
+        "log214-basis",
+        "geo214-porosity"
+      ],
+      "summary": "Скважина № 214, обводнённость — 32 % [1].",
+      "mode": "llm",
+      "retrieval": "hybrid",
+      "model": "qwen3:4b",
+      "question": "Какая доля воды в продукции скважины № 214?",
+      "ms": 21416.7
+    },
+    {
+      "status": "answer",
+      "selected": [
+        "test214-pressure",
+        "test217-pressure"
+      ],
+      "ranked": [
+        "test217-pressure",
+        "test214-pressure",
+        "reg217v1-limit",
+        "reg214v2-limit",
+        "reg217v1-scope"
+      ],
+      "summary": "Скважина № 214, устьевое давление — 12,6 МПа [1]. Скважина № 217, устьевое давление — 11,4 МПа [2].",
+      "mode": "llm",
+      "retrieval": "hybrid",
+      "model": "qwen3:4b",
+      "question": "Сравни устьевое давление по замерам на скважинах 214 и 217.",
+      "ms": 24522.7
+    },
+    {
+      "status": "answer",
+      "selected": [
+        "geo214-porosity",
+        "geo217-porosity"
+      ],
+      "ranked": [
+        "geo214-porosity",
+        "geo217-porosity",
+        "geo217-method",
+        "geo214-method",
+        "geo217-thickness"
+      ],
+      "summary": "Скважина № 214, пористость — 19,2 % [1]. Скважина № 217, пористость — 16,8 % [2].",
+      "mode": "llm",
+      "retrieval": "hybrid",
+      "model": "qwen3:4b",
+      "question": "Сопоставь пористость пласта СВ-3 по скважинам 214 и 217.",
+      "ms": 24569.2
+    },
+    {
+      "status": "answer",
+      "selected": [
+        "test214-reservoir",
+        "test214-temp"
+      ],
+      "ranked": [
+        "test214-temp",
+        "test214-reservoir",
+        "test217-temp",
+        "test214-method",
+        "test217-reservoir"
+      ],
+      "summary": "Скважина № 214, пластовое давление — 23,8 МПа [1]. Скважина № 214, пластовая температура — 82 °C [2].",
+      "mode": "llm",
+      "retrieval": "hybrid",
+      "model": "qwen3:4b",
+      "question": "Какие пластовые давление и температура у скважины 214?",
+      "ms": 28230.1
+    }
+  ]
+}
