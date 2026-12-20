@@ -30,7 +30,7 @@ def wait_for(url, ready, seconds):
             if ready(data):
                 return data
             reason = str(data)[:200]
-        except (URLError, TimeoutError) as exc:
+        except (URLError, TimeoutError, ConnectionError) as exc:
             reason = str(exc)
         if time.monotonic() >= deadline:
             raise SystemExit(f"Нет готовности за {seconds} с. {url} · {reason}")
