@@ -1,0 +1,46 @@
+name: Публикация учебного демо
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Опубликовать статическую сборку из основной ветки на GitHub Pages
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: inputs.publish && github.event.repository.private == false && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    uses: ./.github/workflows/ci.yml
+    with:
+      stage_pages: true
+
+  deploy:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Публикация проверенной сборки
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Проверка опубликованной страницы
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          curl --fail --silent --show-error --location --max-time 20 \
+            --retry 5 --retry-all-errors "$PAGE_URL" -o index.html
+          grep -Fq '<title>Горизонт' index.html

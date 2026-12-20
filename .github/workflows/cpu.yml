@@ -1,0 +1,40 @@
+name: Локальная LLM на CPU
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Выберите модель для полного стенда
+        type: choice
+        options:
+          - qwen3:0.6b
+          - qwen3:4b
+        default: qwen3:0.6b
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  inference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      LLM_MODEL: ${{ inputs.model }}
+      OLLAMA_MAX_LOADED_MODELS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Сборка и загрузка весов
+        run: docker compose up -d --build
+      - name: Проверка API, векторного поиска и метрик
+        run: python3 ops/check_stack.py full
+      - name: Реальная генерация без подмены модели
+        run: docker compose exec -T api python -m tools.smoke_llm
+      - name: Состояние сервисов
+        if: always()
+        run: docker compose ps -a
+      - if: failure()
+        run: docker compose logs --tail 60
+      - if: always()
+        run: docker compose down --volumes
