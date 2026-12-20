@@ -1,0 +1,42 @@
+[
+  {
+    "question": "В ноябрьской редакции РГ-214 сколько МПа допускается на устье?",
+    "status": "answer", "expected": ["reg214v2-limit"], "contains": ["14 МПа"]
+  },
+  {
+    "question": "Какой был предел давления на устье скв. 214 на 15 октября 2026 года?",
+    "status": "answer", "expected": ["reg214v1-limit"], "contains": ["16 МПа"]
+  },
+  {
+    "question": "Скв. № 217 — сколько процентов воды в добытой жидкости?",
+    "status": "answer", "expected": ["flow217-water"], "contains": ["41 %"]
+  },
+  {
+    "question": "Какую температуру пласта зафиксировали в скв. 214 и 217?",
+    "status": "answer", "expected": ["test214-temp", "test217-temp"], "contains": ["82 °C", "86 °C"]
+  },
+  {
+    "question": "Сопоставь паспортный предел измерений МН-214 с фактическим давлением на устье этой скважины.",
+    "status": "answer", "expected": ["gauge214-range", "test214-pressure"], "contains": ["25 МПа", "12,6 МПа"]
+  },
+  {
+    "question": "За 18.11.2026 по 214-й скважине нужны обе записи о суточном дебите жидкости.",
+    "status": "conflict", "expected": ["flow214-rate", "log214-rate"], "contains": ["86 м³/сут", "92 м³/сут"]
+  },
+  {
+    "question": "Какое давление на забое скважины 214 замерили перед остановкой?",
+    "status": "insufficient", "expected": [], "contains": []
+  },
+  {
+    "question": "Сколько нефти в тоннах за сутки добыли на скважине 217?",
+    "status": "insufficient", "expected": [], "contains": []
+  },
+  {
+    "question": "Какая пористость у пласта СВ-7 в скважине 214?",
+    "status": "insufficient", "expected": [], "contains": []
+  },
+  {
+    "question": "Чему равно устьевое давление в скважине 217 по замеру 18 ноября 2026 года?",
+    "status": "insufficient", "expected": [], "contains": []
+  }
+]

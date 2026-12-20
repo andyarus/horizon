@@ -1,0 +1,390 @@
+[
+  {
+    "question": "Как изменился предел устьевого давления скважины 214 между редакциями регламента?",
+    "status": "conflict",
+    "expected": [
+      "reg214v2-limit",
+      "reg214v1-limit"
+    ],
+    "contains": [
+      "14 МПа",
+      "16 МПа"
+    ]
+  },
+  {
+    "question": "Сравни последний замер устьевого давления на скважине 214 с действующим пределом",
+    "status": "answer",
+    "expected": [
+      "test214-pressure",
+      "reg214v2-limit"
+    ],
+    "contains": [
+      "12,6 МПа",
+      "14 МПа"
+    ]
+  },
+  {
+    "question": "Какой дебит жидкости зафиксирован на скважине 214 18 ноября 2026 года?",
+    "status": "conflict",
+    "expected": [
+      "flow214-rate",
+      "log214-rate"
+    ],
+    "contains": [
+      "86 м³/сут",
+      "92 м³/сут"
+    ]
+  },
+  {
+    "question": "Сколько стоил ремонт скважины 214?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Какой предел устьевого давления скважины 214?",
+    "status": "conflict",
+    "expected": [
+      "reg214v2-limit",
+      "reg214v1-limit"
+    ],
+    "contains": [
+      "14 МПа",
+      "16 МПа"
+    ]
+  },
+  {
+    "question": "Какой лимит давления на устье действует для скважины № 214?",
+    "status": "answer",
+    "expected": [
+      "reg214v2-limit"
+    ],
+    "contains": [
+      "14 МПа"
+    ]
+  },
+  {
+    "question": "Какое ограничение устьевого давления было в первой редакции РГ-214?",
+    "status": "answer",
+    "expected": [
+      "reg214v1-limit"
+    ],
+    "contains": [
+      "16 МПа"
+    ]
+  },
+  {
+    "question": "Предел устьевого давления в редакции 2 регламента РГ-214?",
+    "status": "answer",
+    "expected": [
+      "reg214v2-limit"
+    ],
+    "contains": [
+      "14 МПа"
+    ]
+  },
+  {
+    "question": "Какое давление намерили на устье скважины № 214?",
+    "status": "answer",
+    "expected": [
+      "test214-pressure"
+    ],
+    "contains": [
+      "12,6 МПа"
+    ]
+  },
+  {
+    "question": "Назови устьевое давление по ГДИ-217.",
+    "status": "answer",
+    "expected": [
+      "test217-pressure"
+    ],
+    "contains": [
+      "11,4 МПа"
+    ]
+  },
+  {
+    "question": "Какое максимальное устьевое давление по регламенту у скважины 217?",
+    "status": "answer",
+    "expected": [
+      "reg217v1-limit"
+    ],
+    "contains": [
+      "15 МПа"
+    ]
+  },
+  {
+    "question": "До какого давления измеряет манометр МН-214?",
+    "status": "answer",
+    "expected": [
+      "gauge214-range"
+    ],
+    "contains": [
+      "25 МПа"
+    ]
+  },
+  {
+    "question": "Какой класс точности у манометра на скважине 217?",
+    "status": "answer",
+    "expected": [
+      "gauge217-accuracy"
+    ],
+    "contains": [
+      "1,0"
+    ]
+  },
+  {
+    "question": "Верхний предел измерений и класс точности МН-214?",
+    "status": "answer",
+    "expected": [
+      "gauge214-range",
+      "gauge214-accuracy"
+    ],
+    "contains": [
+      "25 МПа",
+      "0,6"
+    ]
+  },
+  {
+    "question": "Какое пластовое давление получили на скважине 214?",
+    "status": "answer",
+    "expected": [
+      "test214-reservoir"
+    ],
+    "contains": [
+      "23,8 МПа"
+    ]
+  },
+  {
+    "question": "Какова температура пласта по скважине 217?",
+    "status": "answer",
+    "expected": [
+      "test217-temp"
+    ],
+    "contains": [
+      "86 °C"
+    ]
+  },
+  {
+    "question": "Какие пластовые давление и температура у скважины 214?",
+    "status": "answer",
+    "expected": [
+      "test214-reservoir",
+      "test214-temp"
+    ],
+    "contains": [
+      "23,8 МПа",
+      "82 °C"
+    ]
+  },
+  {
+    "question": "Каковы дебит жидкости и обводнённость скважины 217?",
+    "status": "answer",
+    "expected": [
+      "flow217-rate",
+      "flow217-water"
+    ],
+    "contains": [
+      "73 м³/сут",
+      "41 %"
+    ]
+  },
+  {
+    "question": "Какая доля воды в продукции скважины № 214?",
+    "status": "answer",
+    "expected": [
+      "flow214-water"
+    ],
+    "contains": [
+      "32 %"
+    ]
+  },
+  {
+    "question": "Сколько жидкости за сутки дала скважина 214 по сменному журналу?",
+    "status": "answer",
+    "expected": [
+      "log214-rate"
+    ],
+    "contains": [
+      "92 м³/сут"
+    ]
+  },
+  {
+    "question": "Дебит жидкости по данным замерной установки ЗУ-214 за 18.11.2026?",
+    "status": "answer",
+    "expected": [
+      "flow214-rate"
+    ],
+    "contains": [
+      "86 м³/сут"
+    ]
+  },
+  {
+    "question": "Совпадает ли дебит жидкости в журнале и отчёте по скважине 214?",
+    "status": "conflict",
+    "expected": [
+      "flow214-rate",
+      "log214-rate"
+    ],
+    "contains": [
+      "86 м³/сут",
+      "92 м³/сут"
+    ]
+  },
+  {
+    "question": "Укажи эффективную толщину пласта СВ-3 в скважине 214.",
+    "status": "answer",
+    "expected": [
+      "geo214-thickness"
+    ],
+    "contains": [
+      "18,4 м"
+    ]
+  },
+  {
+    "question": "Какова пористость коллектора по скважине 217?",
+    "status": "answer",
+    "expected": [
+      "geo217-porosity"
+    ],
+    "contains": [
+      "16,8 %"
+    ]
+  },
+  {
+    "question": "Чему равна проницаемость по керну скважины № 214?",
+    "status": "answer",
+    "expected": [
+      "geo214-permeability"
+    ],
+    "contains": [
+      "124 мД"
+    ]
+  },
+  {
+    "question": "Каковы пористость и проницаемость пласта СВ-3 в скважине 217?",
+    "status": "answer",
+    "expected": [
+      "geo217-porosity",
+      "geo217-permeability"
+    ],
+    "contains": [
+      "16,8 %",
+      "89 мД"
+    ]
+  },
+  {
+    "question": "Как долго проверяли канал на скважине 214?",
+    "status": "answer",
+    "expected": [
+      "work214-duration"
+    ],
+    "contains": [
+      "45 мин"
+    ]
+  },
+  {
+    "question": "Продолжительность работ по ЖР-214 за 17.11.2026?",
+    "status": "answer",
+    "expected": [
+      "work214-duration"
+    ],
+    "contains": [
+      "45 мин"
+    ]
+  },
+  {
+    "question": "Сравни устьевое давление по замерам на скважинах 214 и 217.",
+    "status": "answer",
+    "expected": [
+      "test214-pressure",
+      "test217-pressure"
+    ],
+    "contains": [
+      "12,6 МПа",
+      "11,4 МПа"
+    ]
+  },
+  {
+    "question": "Сопоставь пористость пласта СВ-3 по скважинам 214 и 217.",
+    "status": "answer",
+    "expected": [
+      "geo214-porosity",
+      "geo217-porosity"
+    ],
+    "contains": [
+      "19,2 %",
+      "16,8 %"
+    ]
+  },
+  {
+    "question": "Сравни текущие пределы устьевого давления скважин № 214 и № 217.",
+    "status": "answer",
+    "expected": [
+      "reg214v2-limit",
+      "reg217v1-limit"
+    ],
+    "contains": [
+      "14 МПа",
+      "15 МПа"
+    ]
+  },
+  {
+    "question": "Какой верхний предел измерений указан в паспорте ПС-217?",
+    "status": "answer",
+    "expected": [
+      "gauge217-range"
+    ],
+    "contains": [
+      "40 МПа"
+    ]
+  },
+  {
+    "question": "Чему равно пластовое давление на скважине 999?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Какое устьевое давление было на скважине 214 25.12.2025?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Какой дебит газа у скважины 214?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Какая обводнённость скважины 218?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Кто подрядчик бурения скважины 217?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Какова глубина забоя скважины № 214?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Назови серийный номер насоса на скважине 214.",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  },
+  {
+    "question": "Какая температура воздуха на участке «Северный»?",
+    "status": "insufficient",
+    "expected": [],
+    "contains": []
+  }
+]
