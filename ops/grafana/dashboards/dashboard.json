@@ -1,0 +1,442 @@
+{
+  "uid": "horizon",
+  "title": "Горизонт · Поиск и ответы",
+  "schemaVersion": 39,
+  "version": 1,
+  "tags": [
+    "Горизонт"
+  ],
+  "timezone": "browser",
+  "refresh": "10s",
+  "time": {
+    "from": "now-30m",
+    "to": "now"
+  },
+  "editable": false,
+  "panels": [
+    {
+      "id": 1,
+      "title": "Сбор метрик API",
+      "description": "Последняя попытка опроса /metrics.",
+      "type": "stat",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "h": 5,
+        "w": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "up{job=\"horizon\"}",
+          "legendFormat": "API",
+          "range": false,
+          "instant": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "noValue": "Нет данных",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "1": {
+                  "text": "Есть связь",
+                  "color": "green"
+                },
+                "0": {
+                  "text": "Нет связи",
+                  "color": "orange"
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "graphMode": "none",
+        "colorMode": "value"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Векторный индекс",
+      "description": "Готовность индекса текущего корпуса. Доступность LLM проверяется отдельно.",
+      "type": "stat",
+      "gridPos": {
+        "x": 6,
+        "y": 0,
+        "h": 5,
+        "w": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "horizon_index_ready",
+          "legendFormat": "Индекс",
+          "range": false,
+          "instant": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "noValue": "Нет данных",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "1": {
+                  "text": "Готов",
+                  "color": "green"
+                },
+                "0": {
+                  "text": "Не готов",
+                  "color": "orange"
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "graphMode": "none",
+        "colorMode": "value"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Запросы с запуска",
+      "description": "Завершённые запросы текущего процесса API. После перезапуска счётчик начинается с нуля.",
+      "type": "stat",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "h": 5,
+        "w": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(horizon_queries_total) or vector(0)",
+          "legendFormat": "Запросы",
+          "range": false,
+          "instant": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "green"
+          },
+          "noValue": "Нет данных"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "graphMode": "none",
+        "colorMode": "value"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Время ответа · p95 за 5 мин",
+      "description": "Оценка по гистограмме. Для небольшого числа запросов погрешность велика.",
+      "type": "stat",
+      "gridPos": {
+        "x": 18,
+        "y": 0,
+        "h": 5,
+        "w": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(horizon_query_seconds_bucket[5m])))",
+          "legendFormat": "p95",
+          "range": false,
+          "instant": true
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s",
+          "min": 0,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "green"
+          },
+          "noValue": "Нет данных"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "graphMode": "none",
+        "colorMode": "value"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Результат запроса",
+      "description": "Счётчики API. answer — ответ, insufficient — отказ, conflict — расхождение.",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 5,
+        "w": 12,
+        "h": 9
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (status) (horizon_queries_total)",
+          "legendFormat": "{{status}}",
+          "range": true,
+          "instant": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "noValue": "Нет данных",
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "stepAfter",
+            "fillOpacity": 10
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Источник ответа",
+      "description": "llm — подтверждённая генерация, extract — извлечение. При конфликте и отказе генерация отключена.",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 5,
+        "w": 12,
+        "h": 9
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (mode) (horizon_queries_total)",
+          "legendFormat": "{{mode}}",
+          "range": true,
+          "instant": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "noValue": "Нет данных",
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "stepAfter",
+            "fillOpacity": 10
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Оценки пользователей",
+      "description": "Число событий обратной связи, включая повторное голосование и снятие оценки.",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 14,
+        "w": 12,
+        "h": 9
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (vote) (horizon_feedback_total)",
+          "legendFormat": "{{vote}}",
+          "range": true,
+          "instant": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "noValue": "Нет данных",
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "stepAfter",
+            "fillOpacity": 10
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Ошибки и отклонённые ответы",
+      "description": "Число ошибок по этапам и отклонённых генераций. Пустой график означает отсутствие серии.",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 14,
+        "w": 12,
+        "h": 9
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "horizon"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (stage) (horizon_model_errors_total)",
+          "legendFormat": "{{stage}}",
+          "range": true,
+          "instant": false
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "noValue": "Нет данных",
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "stepAfter",
+            "fillOpacity": 10
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    }
+  ]
+}
